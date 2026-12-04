@@ -10,23 +10,23 @@ class Lineward < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Breaktroughf1/lineward/releases/download/v0.1.0/lineward_0.1.0_darwin_arm64.tar.gz"
-      sha256 "8fd76d5f04d7d387a07aa8681e2292eb4acb758add8bf56844a9e21ec636a230"
+      url "https://github.com/Breaktroughf1/lineward/releases/download/v0.1.1/lineward_0.1.1_darwin_arm64.tar.gz"
+      sha256 "02c6fd38c1f23bf89666058d0a0ab85ccc9604b3b6cd663152681cc99f553205"
     end
     on_intel do
-      url "https://github.com/Breaktroughf1/lineward/releases/download/v0.1.0/lineward_0.1.0_darwin_amd64.tar.gz"
-      sha256 "a6697d5a81d17d429415911a33f2a28aacbe94e147d843e8ebd49d3cba80ff05"
+      url "https://github.com/Breaktroughf1/lineward/releases/download/v0.1.1/lineward_0.1.1_darwin_amd64.tar.gz"
+      sha256 "d047cef06eec5711e9d0cb7aaea3c229e5014aa590414fb8c4b23cbec85a17dd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Breaktroughf1/lineward/releases/download/v0.1.0/lineward_0.1.0_linux_arm64.tar.gz"
-      sha256 "bb4d127941dfe9bd8986bfab9b13ce7ae2bb9adfed30c050db099c23662a5612"
+      url "https://github.com/Breaktroughf1/lineward/releases/download/v0.1.1/lineward_0.1.1_linux_arm64.tar.gz"
+      sha256 "d36c612e25cd0ab8a66bef050e0226f42eda9ebef4780dca395ce1b646324baa"
     end
     on_intel do
-      url "https://github.com/Breaktroughf1/lineward/releases/download/v0.1.0/lineward_0.1.0_linux_amd64.tar.gz"
-      sha256 "cd63d95225479ea490abfcb7bb44bbce9476b384e032c0b09615d8a9f99375cd"
+      url "https://github.com/Breaktroughf1/lineward/releases/download/v0.1.1/lineward_0.1.1_linux_amd64.tar.gz"
+      sha256 "504b6a538d4e2de444648933e3c5f6465c1eb58fcc242dc5df2280247b8cf72a"
     end
   end
 
