@@ -10,23 +10,23 @@ class Appward < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Breaktroughf1/appward/releases/download/v0.1.0/appward_0.1.0_darwin_arm64.tar.gz"
-      sha256 "0548713cb10d5b8492b9391d8c36e2169b60027f00d222381a835ee842f55e74"
+      url "https://github.com/Breaktroughf1/appward/releases/download/v0.1.1/appward_0.1.1_darwin_arm64.tar.gz"
+      sha256 "049c31509c5e6c423b135a0336599f77c829461e47242dfdf31604d6eb75dbee"
     end
     on_intel do
-      url "https://github.com/Breaktroughf1/appward/releases/download/v0.1.0/appward_0.1.0_darwin_amd64.tar.gz"
-      sha256 "1544559a6f76c20104ad3f9aca4a33b1cdc9ca68c6f447c76139cb0051df24b6"
+      url "https://github.com/Breaktroughf1/appward/releases/download/v0.1.1/appward_0.1.1_darwin_amd64.tar.gz"
+      sha256 "256d2385beb29aa94a60d8af4f48392e19ecf5a72cbe9b33b192dfd3e6d97226"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Breaktroughf1/appward/releases/download/v0.1.0/appward_0.1.0_linux_arm64.tar.gz"
-      sha256 "a66d8661ec249ea3fcea348045d2c8ab30f8e63fa9a30e14a9ab37536a2e77e6"
+      url "https://github.com/Breaktroughf1/appward/releases/download/v0.1.1/appward_0.1.1_linux_arm64.tar.gz"
+      sha256 "0bc9c00a8c5e53d0d02b7eac62b890b270772658dfa519f4c45104214781b7a0"
     end
     on_intel do
-      url "https://github.com/Breaktroughf1/appward/releases/download/v0.1.0/appward_0.1.0_linux_amd64.tar.gz"
-      sha256 "39e24ea79558d187144fe5f9fec69957a51eb62c18813f13ca4f9b0660fe46f1"
+      url "https://github.com/Breaktroughf1/appward/releases/download/v0.1.1/appward_0.1.1_linux_amd64.tar.gz"
+      sha256 "2170748f3ff422b2cfb1bb576345ad4cb13cac684387313d30e76a022be9668e"
     end
   end
 
