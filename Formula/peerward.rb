@@ -10,23 +10,23 @@ class Peerward < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Breaktroughf1/peerward/releases/download/v0.1.0/peerward_0.1.0_darwin_arm64.tar.gz"
-      sha256 "0537d269cbe19280d979fb84a4ab14f8390822f1cb4439ab738069d8191a831c"
+      url "https://github.com/Breaktroughf1/peerward/releases/download/v0.1.1/peerward_0.1.1_darwin_arm64.tar.gz"
+      sha256 "de7beb7a6de27c773cc7006fcb292f2da0ef2d814b4036eb1e703dabf9856435"
     end
     on_intel do
-      url "https://github.com/Breaktroughf1/peerward/releases/download/v0.1.0/peerward_0.1.0_darwin_amd64.tar.gz"
-      sha256 "8464e9f80c0a576edebadc67009a1a7a87f989e46260e410796198855517dd7e"
+      url "https://github.com/Breaktroughf1/peerward/releases/download/v0.1.1/peerward_0.1.1_darwin_amd64.tar.gz"
+      sha256 "0c4c0840922a65ddbe8ccb0083505e6f7a005779f8d6333d9a354c8e17893022"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Breaktroughf1/peerward/releases/download/v0.1.0/peerward_0.1.0_linux_arm64.tar.gz"
-      sha256 "ac6911872bf6db7e3a94b864a10921cdb53e13f6f711b105d821049391a666a4"
+      url "https://github.com/Breaktroughf1/peerward/releases/download/v0.1.1/peerward_0.1.1_linux_arm64.tar.gz"
+      sha256 "fc04c2be2ee413212a3a39c7522e64de66a392188b19d8cb39ac892242664f70"
     end
     on_intel do
-      url "https://github.com/Breaktroughf1/peerward/releases/download/v0.1.0/peerward_0.1.0_linux_amd64.tar.gz"
-      sha256 "92062bd1ceaeea8a67c4df64759b89e35438a0db709e2c006b810c3fdda63978"
+      url "https://github.com/Breaktroughf1/peerward/releases/download/v0.1.1/peerward_0.1.1_linux_amd64.tar.gz"
+      sha256 "6cca5a01ca3704775dccc46ca203c967df56fc32d2534d69a57cb2becce4b791"
     end
   end
 
